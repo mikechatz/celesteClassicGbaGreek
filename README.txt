@@ -171,99 +171,127 @@ mebrew.gba»:		       |
 ----> 8. Αποποίηση ευθύνης, αξιώσεις/Disclaimer, demands <----
 
 
-- Το παρόν επίθεμα και η παρούσα ROM δημιουργήθηκαν και παρέχονται
-  εντελώς δωρεάν από τη MikeGRTran5lation5. Οιαδήποτε πώλησή τους
-  ή εμπορική εκμετάλλευσή τους ΑΠΑΓΟΡΕΥΕΤΑΙ, καθότι αντιβαίνει την
+- Το παρόν επίθεμα (η μετάφραση του παιχνιδιού) δημιουργήθηκε και
+  παρέχεται εντελώς δωρεάν από τη MikeGRTran5lation5 υπό την άδεια
+  Creative Commons Αναφορά Δημιουργού - Μη Εμπορική Χρήση -
+  Παρόμοια Διανομή 4.0 (CC BY-NC-SA 4.0):
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+ 
+- Η άδεια καλύπτει μόνο τη συνεισφορά της MikeGRTran5lation5,
+  δηλαδή τη μετάφραση και τις αλλαγές στα γραφικά. Δεν καλύπτει το
+  ίδιο το παιχνίδι ούτε τη μεταφορά του στο Game Boy Advance, τα
+  δικαιώματα των οποίων ανήκουν στους δημιουργούς τους.
+ 
+- Επιτρέπεται η αντιγραφή, η διανομή και η τροποποίηση του
+  επιθέματος, εφόσον: (α) αναφέρεται η MikeGRTran5lation5 ως
+  δημιουργός, παρατίθεται ο σύνδεσμος της άδειας και σημειώνεται
+  αν έγιναν αλλαγές· (β) δεν γίνεται εμπορική χρήση· (γ) οι
+  τροποποιήσεις διανέμονται με την ίδια άδεια. Οιαδήποτε πώληση ή
+  εμπορική εκμετάλλευσή του ΑΠΑΓΟΡΕΥΕΤΑΙ, καθότι αντιβαίνει την
   επιθυμία τού δημιουργού.
-
-- Το επίθεμα και η ROM μπορούν να διανεμηθούν ελεύθερα, εφόσον συ-
-  νοδεύονται από το παρόν readme.txt ΑΝΑΛΛΟΙΩΤΟ! Κάθε διανομής πρέ-
-  πει να έχει προηγηθεί επικοινωνία με τους δημιουργούς, των οποίων
-  τα στοιχεία αναγράφονται ανωτέρω, και γραπτή άδεια.
-
-- Η MikeGRTran5lation5 είναι εντελώς ανεξάρτητη και δε συνεργάζεται
-  ούτε με τη Nintendo Co. Ltd. ούτε με οιαδήποτε άλλη εταιρεία.
-
+ 
+- Η διανομή του επιθέματος δεν προϋποθέτει προηγούμενη επικοινωνία
+  ούτε γραπτή άδεια. Η ενημέρωση του δημιουργού, ωστόσο, είναι
+  πάντοτε ευπρόσδεκτη.
+ 
+- Το επίθεμα περιέχει μόνο τη μετάφραση και τις αλλαγές στα
+  γραφικά. Δεν περιλαμβάνει ROM ούτε οιοδήποτε τμήμα του
+  παιχνιδιού ή της μεταφοράς του, τα οποία πρέπει να αποκτηθούν
+  ξεχωριστά. Η ROM δεν διανέμεται μαζί με αυτό.
+ 
+- Η MikeGRTran5lation5 είναι εντελώς ανεξάρτητη και δε
+  συνεργάζεται ούτε με τους δημιουργούς του Celeste Classic και
+  της μεταφοράς του ούτε με οιαδήποτε εταιρεία.
+ 
 - Η MikeGRTran5lation5 δε σχετίζεται με τους παράνομους ιστοχώρους
-  διαμοιρασμού ROM. Παρέχει δε μόνο επιθέματα μετάφρασης που προορί-
-  ζονται για ROM που οι χρήστες κατέχουν ήδη, είτε ως προσωπικό α-
-  ντίγραφο κασέτας-δίσκου είτε από προγράμματα που δεν δύνανται να
-  τύχουν εμπορικής εκμεταλλεύσεως πλέον λόγω παλαιότητας («abandon-
-  ware"). Η MikeGRTran5lation5 καταδικάζει την πειρατεία προγραμμά-
-  των ή ROM.
-
-- Η MikeGRTran5lation5 δεν εγγυάται ότι τα προϊόντα της θα λειτουρ-
-  γήσουν σε όλους τους Η/Υ και για όλους τους χρήστες.
-
+  διαμοιρασμού ROM. Παρέχει δε μόνο επιθέματα μετάφρασης που
+  προορίζονται για αντίγραφα που οι χρήστες έχουν αποκτήσει
+  νόμιμα. Η MikeGRTran5lation5 καταδικάζει την πειρατεία
+  προγραμμάτων ή ROM.
+ 
+- Η MikeGRTran5lation5 δεν εγγυάται ότι τα προϊόντα της θα
+  λειτουργήσουν σε όλους τους Η/Υ και για όλους τους χρήστες.
+ 
 - Η MikeGRTran5lation5 δεν ευθύνεται αν από τη χρήση των προϊόντων
-  προκληθούν οιασδήποτε φύσεως ζημίες σε βάρος τού χρήστη, ούτε υ-
-  ποχρεούται να αποζημιώσει τον χρήστη σε τέτοια περίπτωση.
-
-- Τα περιεχόμενα του παρόντος συμπιεσμένου αρχείου έχουν ελεγχθεί
-  για ιούς από το Avast Free Antivirus στις 30 Αυγούστου 2021. Ό-
-  μως η MikeGRTran5lation5 δεν αποκλείει τη μόλυνση των προϊόντων
-  της από ιούς. Εξακολουθητικά, δε φέρει ευθύνη για πιθανές ζημίες
-  από ιό που βρισκόταν στα προϊόντα της και δεν υποχρεούται να α-
-  ποζημιώσει τους χρήστες σε τέτοια περίπτωση
-
+  προκληθούν οιασδήποτε φύσεως ζημίες σε βάρος τού χρήστη, ούτε
+  υποχρεούται να αποζημιώσει τον χρήστη σε τέτοια περίπτωση.
+ 
+- Το επίθεμα πρέπει να λαμβάνεται μόνο από το επίσημο αποθετήριο
+  στο GitHub. Η MikeGRTran5lation5 δεν ευθύνεται για ιούς σε
+  αντίγραφα που διανέμονται αλλού και δεν υποχρεούται να
+  αποζημιώσει τους χρήστες σε τέτοια περίπτωση.
+ 
 /\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/
-
-- This patch and this ROM were created and are distributed complete-
-  ly free of charge by MikeGRTran5lation5. Any sell or commercial
-  exploitation of this patch or ROM is PROHIBITED, as it contradicts
-  the creator's wish.
-
-- The patch and the ROM can be distributed freely, providing that
-  they are accompanied by this very readme.txt UNALTERED! Αny such
-  distribution must be preceded by contact with the creators, whose
-  contact information is written above.
-
-- MikeGRTranlation5 is completely indipendent and is not affili-
-  ated to Nintendo Co. Ltd. or from any other company.
-
-- MikeGRTran5lation5 is not affiliated with illicit ROM distri-
-  buting sites. It provides only translation patches which are
-  intended for usage with ROMs that users already own, either
-  as a personal copy of cartridge-disc or from softwares that
-  will not be commercially exploited due to oldness ("abandonwa-
-  re"). MikeGRTran5lation5 condemns software or ROM piracy.
-
+ 
+- This patch (the translation of the game) was created and is
+  distributed completely free of charge by MikeGRTran5lation5
+  under the Creative Commons Attribution-NonCommercial-ShareAlike
+  4.0 licence (CC BY-NC-SA 4.0):
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+ 
+- The licence covers only the contribution of MikeGRTran5lation5,
+  namely the translation and the graphics edits. It does not cover
+  the game itself or its port to the Game Boy Advance, the rights
+  to which belong to their creators.
+ 
+- The patch may be copied, distributed and modified, provided
+  that: (a) MikeGRTran5lation5 is credited as the creator, the
+  link to the licence is given and any changes are indicated; (b)
+  it is not used commercially; (c) modifications are distributed
+  under the same licence. Any sale or commercial exploitation of
+  it is PROHIBITED, as it contradicts the creator's wish.
+ 
+- Distributing the patch requires neither prior contact nor
+  written permission. Being informed, however, is always welcome.
+ 
+- The patch contains only the translation and the graphics edits.
+  It includes no ROM and no part of the game or its port, which
+  must be obtained separately. The ROM is not distributed with it.
+ 
+- MikeGRTran5lation5 is completely independent and is not
+  affiliated with the creators of Celeste Classic and of its port,
+  or with any company.
+ 
+- MikeGRTran5lation5 is not affiliated with illicit ROM
+  distributing sites. It provides only translation patches which
+  are intended for copies that users have obtained legally.
+  MikeGRTran5lation5 condemns software or ROM piracy.
+ 
 - MikeGRTran5lation5 does not guarantee that its products will
-  operate correctly on every Computer and for every user.
-
-- MikeGRTran5lation5 is not responsible if damages of whichso-
-  ever nature are caused from usage against the user, nor is 
-  obliged to compensate the user in such occasion.
-
-- The contents of this compressed file were checked for viruses
-  by Avast Free Antivirus on August 30th, 2021. However, MikeGR-
-  Tran5lation5 does not exclude the probability of its products
-  being infected by viruses. Consequently, is not liable for po-
-  tential damages by viruses which were located in its products,
-  nor is obliged to compensate the user in such incidence.
-
-
-
+  operate correctly on every computer and for every user.
+ 
+- MikeGRTran5lation5 is not responsible if damages of whatsoever
+  nature are caused from usage against the user, nor is obliged to
+  compensate the user in such occasion.
+ 
+- The patch should be obtained only from the official repository
+  on GitHub. MikeGRTran5lation5 is not liable for viruses in
+  copies distributed elsewhere, nor is obliged to compensate the
+  users in such incidence.
+ 
+ 
+ 
 -------------> 9. Ευχαριστίες/Acknowledgements <--------------
-
-
+ 
+ 
 Αισθάνομαι την υποχρέωση να ευχαριστήσω:
-
+ 
 - τους Ματτ Θόρσον και Νόελ Μπέρρυ για το καταπληκτικό παιχνίδι
   που δημιούργησαν,
-
-- Τον JeffRulz (GitHub) για την έξυπνη ιδέα να μεταφέρει το παι-
-  χνίδι στο Game Boy Advance.
-
+ 
+- τον JeffRuLz (GitHub) για την έξυπνη ιδέα να μεταφέρει το
+  παιχνίδι στο Game Boy Advance, και για τη δημιουργία της
+  μεταφοράς του.
+ 
 /\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/
-
+ 
 I feel an obligation to thank:
-
-- Matt Thorson and Noel Berry for this amazing game that they cre-
-  ated.
-
-- JeffRulz (GitHub) for his brilliant idea to port the game to the
-  Game Boy Advance.
+ 
+- Matt Thorson and Noel Berry for this amazing game that they
+  created.
+ 
+- JeffRuLz (GitHub) for his brilliant idea to port the game to the
+  Game Boy Advance, and for creating the port.
 
 
   Μετά τιμής,
